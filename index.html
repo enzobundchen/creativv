@@ -148,16 +148,10 @@ section{position:relative}
 
 
 /* Portfólio */
-.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(90px,9vw,128px);gap:14px}
-.g-item{position:relative;overflow:hidden;background:var(--ink);cursor:zoom-in}
-.g-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .8s var(--ease);filter:saturate(.9)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch;justify-items:stretch}
+.g-item{position:relative;overflow:hidden;background:var(--ink);cursor:zoom-in;aspect-ratio:4/5;margin:0}
+.g-item img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .8s var(--ease);filter:saturate(.9)}
 .g-item:hover img{transform:scale(1.06);filter:saturate(1.05)}
-.g1{grid-column:1/5;grid-row:1/6}
-.g2{grid-column:5/9;grid-row:1/4}
-.g3{grid-column:9/13;grid-row:1/5}
-.g4{grid-column:5/9;grid-row:4/9}
-.g5{grid-column:1/5;grid-row:6/9}
-.g6{grid-column:9/13;grid-row:5/9}
 .gallery-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
 .gallery-foot p{color:var(--muted);font-size:14px}
 
@@ -253,8 +247,7 @@ section{position:relative}
   .step,.step+.step{padding:36px 0 30px;border-left:0;border-top:1px solid rgba(11,10,9,.16)}
   .step+.step::after{left:0}
   .map{border-left:0;border-top:1px solid var(--line);min-height:360px}
-  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto}
-  .g-item{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/4}
+  .gallery{grid-template-columns:repeat(2,1fr)}
 }
 @media (min-width:961px){.mobile-menu{display:none}}
 @media (max-width:600px){
@@ -411,12 +404,27 @@ section{position:relative}
       <p class="lead reveal d2">Alguns dos resultados recentes de clientes que passaram pelo Creativv. Clique para ampliar.</p>
     </div>
     <div class="gallery">
-      <figure class="g-item g1 reveal" tabindex="0"><img src="img/alana.jpg" alt="Produção de cabelo e maquiagem — Alana Manentt" loading="lazy"></figure>
-      <figure class="g-item g2 reveal d1" tabindex="0"><img src="img/unhas.jpg" alt="Unhas amendoadas em tom nude com esmaltação em gel" loading="lazy"></figure>
-      <figure class="g-item g3 reveal d2" tabindex="0"><img src="img/madrinha.jpg" alt="Penteado semipreso com ondas para madrinha" loading="lazy"></figure>
-      <figure class="g-item g4 reveal d1" tabindex="0"><img src="img/aline.jpg" alt="Cliente Aline Araújo com cor renovada e novo corte" loading="lazy"></figure>
-      <figure class="g-item g5 reveal" tabindex="0"><img src="img/maquiagem-noiva.webp" alt="Maquiadora do Creativv finalizando o batom de uma noiva" loading="lazy" style="object-position:58% 55%"></figure>
-      <figure class="g-item g6 reveal d2" tabindex="0"><img src="img/maquiagem-cliente.webp" alt="Cliente sorrindo no salão com maquiagem e cabelo produzidos pelo Creativv" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/alana.jpg" alt="Produção de cabelo e maquiagem — Alana Manentt" loading="lazy"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/unhas.jpg" alt="Unhas amendoadas em tom nude com esmaltação em gel" loading="lazy"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/madrinha.jpg" alt="Penteado semipreso com ondas para madrinha" loading="lazy"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/aline.jpg" alt="Cliente Aline Araújo com cor renovada e novo corte" loading="lazy"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/maquiagem-noiva.webp" alt="Maquiadora do Creativv finalizando o batom de uma noiva" loading="lazy" style="object-position:58% 55%"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/maquiagem-cliente.webp" alt="Cliente sorrindo no salão com maquiagem e cabelo produzidos pelo Creativv" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/portfolio-01.jpg" alt="Noiva com coque texturizado e maquiagem iluminada" loading="lazy" style="object-position:50% 20%"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/portfolio-02.jpg" alt="Ensaio de casal com produção de cabelo e maquiagem" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/portfolio-03.jpg" alt="Casal abraçado em ensaio com produção Creativv" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/portfolio-04.jpg" alt="Casal em ensaio de estúdio com fundo escuro" loading="lazy" style="object-position:50% 40%"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/portfolio-05.jpg" alt="Rabo de cavalo polido e batom vermelho em camarim" loading="lazy" style="object-position:50% 25%"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/portfolio-06.jpg" alt="Maquiadora aplicando lápis labial vermelho" loading="lazy" style="object-position:60% 50%"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/portfolio-07.jpg" alt="Cliente com cabelo lilás e maquiagem suave" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/portfolio-08.jpg" alt="Cliente com cabelo prateado lilás sorrindo no camarim" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/portfolio-09.jpg" alt="Cabelo com ondas e mechas iluminadas, batom pink" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/portfolio-10.jpg" alt="Cliente sorrindo com maquiagem e ondas iluminadas" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/portfolio-11.jpg" alt="Unhas amendoadas com efeito olho de gato dourado" loading="lazy"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/portfolio-12.jpg" alt="Unhas em tom rosé com acabamento brilhante" loading="lazy"></figure>
+      <figure class="g-item reveal" tabindex="0"><img src="img/portfolio-13.jpg" alt="Penteado preso com cachos em diferentes ângulos" loading="lazy" style="object-position:50% 0%"></figure>
+      <figure class="g-item reveal d1" tabindex="0"><img src="img/portfolio-14.jpg" alt="Aplicação de batom com pincel em maquiagem de noiva" loading="lazy" style="object-position:55% 50%"></figure>
+      <figure class="g-item reveal d2" tabindex="0"><img src="img/portfolio-15.jpg" alt="Noiva com tiara recebendo finalização do penteado" loading="lazy" style="object-position:50% 30%"></figure>
     </div>
     <div class="gallery-foot reveal">
       <p>Acompanhe novos trabalhos todos os dias no nosso Instagram.</p>
